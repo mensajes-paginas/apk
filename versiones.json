@@ -1,0 +1,21 @@
+{
+  "actualizado": "2026-12-19",
+  "apps": {
+    "mensajes": {
+      "nombre": "Mensajes",
+      "archivo": "Mensajes-10191.apk",
+      "versionCode": "10191",
+      "sha256": "a7d274178dabbf01d6083f6cc257981f980eebc0740f4597559f05e51a059cb8",
+      "tamano": 15328962,
+      "fecha": "2026-12-19"
+    },
+    "negocio": {
+      "nombre": "Mensajes Negocio",
+      "archivo": "MensajesNegocio-9.apk",
+      "versionCode": "10009",
+      "sha256": "bb152b18faa68669ad0f2e947e0b416caa55af56f26eeaccee217eb26ce8fe4b",
+      "tamano": 15328962,
+      "fecha": "2026-12-19"
+    }
+  }
+}
