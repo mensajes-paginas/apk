@@ -21,6 +21,17 @@
       "sha256": "e28e07c88c8698179e469cb1c727783b64ac7bd3948e33cae9a62317abde40fc",
       "tamano": 15279716,
       "estado": "prueba, en revision"
+    },
+    {
+      "id": "negocio",
+      "nombre": "Mensajes Negocio (respaldo)",
+      "paquete": "com.mensajes.negocio",
+      "versionCode": 10011,
+      "versionName": "11",
+      "archivo": "negocio/MensajesNegocio-11.apk",
+      "sha256": "85fb007a19b0bdd11033fccd7774016bf8572ea2c20c0cd4ff504ec82df1fbaa",
+      "tamano": 15341250,
+      "estado": "respaldo de la anterior"
     }
   ]
 }
