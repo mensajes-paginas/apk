@@ -10,12 +10,13 @@
     "nota": "App personal, compilación de prueba en revisión."
   },
   "com.mensajes.negocio": {
-    "versionCode": 10048,
-    "versionName": "48",
-    "apk": "negocio/MensajesNegocio-48.apk",
-    "sha256": "bc1274fe6a5e5213c6ed23db095aa2cd7d5917fb2de1751b28f913b5b0eb887e",
-    "bytes": 15296100,
-    "fecha": "2026-12-19T14:37:00Z",
-    "nota": "Avisos de plantillas como diálogo con botón Cerrar, sin red dicen la verdad, la lista sin red muestra las guardadas, el buscador no repite el aviso y la banda de versión nueva ya no tapa el título."
+    "versionCode": 10063,
+    "versionName": "63",
+    "apk": "negocio/MensajesNegocio-63.apk",
+    "url": "https://mensajes-paginas.github.io/descargas/apk/MensajesNegocio-63.apk",
+    "sha256": "043d79a5327107202470870b16bb4a69e64d25dda379b344ff28d4c2735307a6",
+    "bytes": 15308388,
+    "fecha": "2026-12-19T17:59:00Z",
+    "nota": "Build 63 de Mensajes Negocio."
   }
 }
