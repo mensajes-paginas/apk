@@ -10,12 +10,12 @@
     "nota": "App personal, compilación de prueba en revisión."
   },
   "com.mensajes.negocio": {
-    "versionCode": 10045,
-    "versionName": "45",
-    "apk": "negocio/MensajesNegocio-45.apk",
-    "sha256": "6658ff823646f43f56402545dcc329a39eafeed1d2468b1f6bd3f2220fcdd9db",
+    "versionCode": 10048,
+    "versionName": "48",
+    "apk": "negocio/MensajesNegocio-48.apk",
+    "sha256": "bc1274fe6a5e5213c6ed23db095aa2cd7d5917fb2de1751b28f913b5b0eb887e",
     "bytes": 15296100,
-    "fecha": "2026-12-19T14:16:00Z",
-    "nota": "Sin red, la lista de plantillas muestra las que ya están guardadas en el teléfono, y las filas distinguen Abrir de las que hay que bajar."
+    "fecha": "2026-12-19T14:37:00Z",
+    "nota": "Avisos de plantillas como diálogo con botón Cerrar, sin red dicen la verdad, la lista sin red muestra las guardadas, el buscador no repite el aviso y la banda de versión nueva ya no tapa el título."
   }
 }
