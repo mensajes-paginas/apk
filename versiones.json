@@ -5,9 +5,9 @@
       "id": "mensajes",
       "nombre": "Mensajes",
       "paquete": "com.mensajes.app",
-      "versionCode": 10196,
-      "archivo": "mensajes/Mensajes-10196.apk",
-      "sha256": "912fbde1514f3e5e1533c1b3ebca12c0978dee73c631432713ccc78307cf9dd4",
+      "versionCode": 10197,
+      "archivo": "mensajes/Mensajes-10197.apk",
+      "sha256": "cc4d2b753813edb60537ff4c876298f7730abc79ada673a431a17b0a3d7be499",
       "tamano": 15341250,
       "estado": "prueba, en revision"
     },
