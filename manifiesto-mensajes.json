@@ -10,12 +10,12 @@
     "nota": "App personal, compilación de prueba en revisión."
   },
   "com.mensajes.negocio": {
-    "versionCode": 10044,
-    "versionName": "44",
-    "apk": "negocio/MensajesNegocio-44.apk",
-    "sha256": "b8d2133b329a8274b28d15dc69319a7e0f328c9150d4035140aa951186d02b1e",
+    "versionCode": 10045,
+    "versionName": "45",
+    "apk": "negocio/MensajesNegocio-45.apk",
+    "sha256": "6658ff823646f43f56402545dcc329a39eafeed1d2468b1f6bd3f2220fcdd9db",
     "bytes": 15296100,
-    "fecha": "2026-12-19T14:10:00Z",
-    "nota": "Plantillas desde el índice público: los nueve giros en la lista, y Abarrotes y Farmacia se descargan de la página sin cuenta."
+    "fecha": "2026-12-19T14:16:00Z",
+    "nota": "Sin red, la lista de plantillas muestra las que ya están guardadas en el teléfono, y las filas distinguen Abrir de las que hay que bajar."
   }
 }
