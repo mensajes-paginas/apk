@@ -25,10 +25,10 @@
       "id": "negocio",
       "nombre": "Mensajes Negocio",
       "paquete": "com.mensajes.negocio",
-      "versionCode": 10012,
-      "versionName": "12",
-      "archivo": "negocio/MensajesNegocio-12.apk",
-      "sha256": "e28e07c88c8698179e469cb1c727783b64ac7bd3948e33cae9a62317abde40fc",
+      "versionCode": 10013,
+      "versionName": "13",
+      "archivo": "negocio/MensajesNegocio-13.apk",
+      "sha256": "abe5a5bbafc72ca3451066e3c72afc529b17dac5ca0939592427200ef8efa3a3",
       "tamano": 15279716,
       "estado": "prueba, en revision"
     },
@@ -36,11 +36,11 @@
       "id": "negocio",
       "nombre": "Mensajes Negocio (respaldo)",
       "paquete": "com.mensajes.negocio",
-      "versionCode": 10011,
-      "versionName": "11",
-      "archivo": "negocio/MensajesNegocio-11.apk",
-      "sha256": "85fb007a19b0bdd11033fccd7774016bf8572ea2c20c0cd4ff504ec82df1fbaa",
-      "tamano": 15341250,
+      "versionCode": 10012,
+      "versionName": "12",
+      "archivo": "negocio/MensajesNegocio-12.apk",
+      "sha256": "e28e07c88c8698179e469cb1c727783b64ac7bd3948e33cae9a62317abde40fc",
+      "tamano": 15279716,
       "estado": "respaldo de la anterior"
     }
   ]
