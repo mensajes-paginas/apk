@@ -15,9 +15,9 @@
       "id": "negocio",
       "nombre": "Mensajes Negocio",
       "paquete": "com.mensajes.negocio",
-      "versionCode": 10010,
-      "archivo": "negocio/MensajesNegocio-10.apk",
-      "sha256": "3d527ef6981969fc90d65af25ff1308049bae15525048f7ae56f685f248b9da7",
+      "versionCode": 10011,
+      "archivo": "negocio/MensajesNegocio-11.apk",
+      "sha256": "85fb007a19b0bdd11033fccd7774016bf8572ea2c20c0cd4ff504ec82df1fbaa",
       "tamano": 15341250,
       "estado": "prueba, en revision"
     }
