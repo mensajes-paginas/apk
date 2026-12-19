@@ -1,13 +1,14 @@
 {
   "esquema": 1,
   "com.mensajes.app": {
-    "versionCode": 10209,
-    "versionName": "10209",
-    "apk": "mensajes/Mensajes-10209.apk",
-    "sha256": "6b78b66a4dc52db47e6c2d131edce2e70ca6f5b9da47e5fe4e60ca60ba279316",
-    "bytes": 15279716,
-    "fecha": "2026-12-19T13:29:00Z",
-    "nota": "App personal, compilación de prueba en revisión."
+    "versionCode": 10220,
+    "versionName": "10220",
+    "sha256": "82e4936f664a28fa24be2528a2dd3dab6d57ca21e9bbd216243a854d1f165a6c",
+    "bytes": 15320676,
+    "fecha": "2026-12-19T18:55:00Z",
+    "nota": "Actualizador arreglado: lee primero el manifiesto de la página y lo vuelve a bajar cada vez que se abre la pantalla de actualización.",
+    "url": "https://mensajes-paginas.github.io/descargas/apk/Mensajes-10220.apk",
+    "apk": "mensajes/Mensajes-10220.apk"
   },
   "com.mensajes.negocio": {
     "versionCode": 10063,
