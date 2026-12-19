@@ -10,12 +10,12 @@
     "nota": "App personal, compilación de prueba en revisión."
   },
   "com.mensajes.negocio": {
-    "versionCode": 10021,
-    "versionName": "21",
-    "apk": "negocio/MensajesNegocio-21.apk",
-    "sha256": "d29a3d240e794640a7a29cf2a272d3fab7b48b26fcdba9574b7f81b1f5382625",
-    "bytes": 15283812,
-    "fecha": "2026-12-19T13:29:00Z",
-    "nota": "Correcciones de texto, el + de Llamadas ya marca, la fila Acento cambia el color, el traductor avisa qué le falta, Novedades reordenada como WhatsApp y sin perfil personal."
+    "versionCode": 10044,
+    "versionName": "44",
+    "apk": "negocio/MensajesNegocio-44.apk",
+    "sha256": "b8d2133b329a8274b28d15dc69319a7e0f328c9150d4035140aa951186d02b1e",
+    "bytes": 15296100,
+    "fecha": "2026-12-19T14:10:00Z",
+    "nota": "Plantillas desde el índice público: los nueve giros en la lista, y Abarrotes y Farmacia se descargan de la página sin cuenta."
   }
 }
